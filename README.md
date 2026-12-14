@@ -6,6 +6,12 @@
 
 下载 [index.html](./index.html)，用浏览器打开即可。字体、角色插画和动画都包含在文件中，无需安装依赖或连接网络。建议使用横屏全屏演示。
 
+也可直接在线访问：[https://printstream-cell.github.io/bittensor_mining/](https://printstream-cell.github.io/bittensor_mining/)
+
+## 演示视频
+
+- [GPU 补贴的黄金价格带（中文配音版）](./GPU补贴的黄金价格带_中文配音版.mp4)
+
 ## 操作
 
 | 操作 | 效果 |
